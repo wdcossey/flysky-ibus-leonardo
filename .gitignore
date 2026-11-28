@@ -1,2 +1,4 @@
 **/_VisualStudio/
 __vm/
+test/build/
+__pycache__/
